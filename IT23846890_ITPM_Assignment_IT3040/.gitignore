@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Playwright
+/playwright-report/
+/test-results/
+/blob-report/
+playwright/.cache/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Results (optional: uncomment if you do not want to commit generated workbooks)
+# *_results.xlsx

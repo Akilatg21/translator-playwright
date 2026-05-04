@@ -1,0 +1,8 @@
+# Replace the line below with your PUBLIC Git repository clone URL.
+# Examples:
+#   https://github.com/Akilatg21/translator-playwright.git
+#   git@github.com:Akilatg21/translator-playwright.git
+#
+# Markers must be able to clone this URL without a password or token.
+
+YOUR_PUBLIC_REPOSITORY_URL_GOES_HERE
